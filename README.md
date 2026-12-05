@@ -1,21 +1,114 @@
-# 💫 About Me:
-Currently a student at Holberton School, I'm a 20-year-old tech enthusiast with a passion for problem-solving through code. I’m diving deep into software engineering, eager to expand my knowledge in various programming languages and technologies. I thrive on challenges and enjoy building projects that make a tangible impact. Always learning, always improving.
+<div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,50:7C3AED,100:06B6D4&height=220&section=header&text=Na3na3&fontSize=54&fontColor=FFFFFF&fontAlignY=38&desc=Developer%20%E2%80%A2%20Builder%20%E2%80%A2%20AI%20Explorer&descAlignY=62&animation=fadeIn" alt="Na3na3 profile banner" width="100%" />
 
-## 🌐 Socials:
-[![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@https://www.youtube.com/@naelelafia8628) 
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=A78BFA&center=true&vCenter=true&width=700&lines=Building+useful+things+with+code.;From+low-level+systems+to+creative+experiences.;Shipping+with+AI+agents+and+modern+workspaces." alt="Typing introduction" />
+</a>
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![Lua](https://img.shields.io/badge/lua-%232C2D72.svg?style=for-the-badge&logo=lua&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![OVH](https://img.shields.io/badge/ovh-%23123F6D.svg?style=for-the-badge&logo=ovh&logoColor=#123F6D) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Adobe After Effects](https://img.shields.io/badge/Adobe%20After%20Effects-9999FF.svg?style=for-the-badge&logo=Adobe%20After%20Effects&logoColor=white) ![Adobe Creative Cloud](https://img.shields.io/badge/Adobe%20Creative%20Cloud-DA1F26.svg?style=for-the-badge&logo=Adobe%20Creative%20Cloud&logoColor=white) ![Adobe Dreamweaver](https://img.shields.io/badge/Adobe%20Dreamweaver-FF61F6.svg?style=for-the-badge&logo=Adobe%20Dreamweaver&logoColor=white) ![Adobe Fonts](https://img.shields.io/badge/Adobe%20Fonts-000B1D.svg?style=for-the-badge&logo=Adobe%20Fonts&logoColor=white) ![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF.svg?style=for-the-badge&logo=Adobe%20Premiere%20Pro&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Adobe Lightroom](https://img.shields.io/badge/Adobe%20Lightroom-31A8FF.svg?style=for-the-badge&logo=Adobe%20Lightroom&logoColor=white) ![Adobe Illustrator](https://img.shields.io/badge/adobe%20illustrator-%23FF9A00.svg?style=for-the-badge&logo=adobe%20illustrator&logoColor=white) ![Blender](https://img.shields.io/badge/blender-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Framer](https://img.shields.io/badge/Framer-black?style=for-the-badge&logo=framer&logoColor=blue)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Naellito&theme=dracula&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=Naellito&theme=dracula&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Naellito&theme=dracula&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+<p>
+  <a href="https://github.com/Naellito"><img src="https://img.shields.io/badge/GitHub-Naellito-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://www.youtube.com/@naelelafia8628"><img src="https://img.shields.io/badge/YouTube-Na3na3-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
+</p>
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Naellito&limit=5&theme=dracula&combine_all_yearly_contributions=true)
+</div>
 
----
-[![](https://visitcount.itsvg.in/api?id=Naellito&icon=6&color=12)](https://visitcount.itsvg.in)
+## 👋 Hey, I'm Na3na3
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+Developer focused on building, experimenting, and turning ideas into practical projects. I enjoy moving between **systems programming, web development, automation, cloud, and creative tooling**.
+
+- 🦀 Exploring the power and reliability of **Rust**
+- 🤖 Building workflows with **AI agents, copilots, and automated workspaces**
+- ⚙️ Interested in **performance, tooling, infrastructure, and developer experience**
+- 🚀 Always turning curiosity into something concrete
+
+## 🧠 Languages & Technologies
+
+<div align="center">
+
+### Languages
+
+![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Lua](https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white)
+![Shell](https://img.shields.io/badge/Shell-121011?style=for-the-badge&logo=gnu-bash&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
+### Development & AI
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
+![OpenAI](https://img.shields.io/badge/AI%20Agents-412991?style=for-the-badge&logo=openai&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+
+### Reverse Engineering & Debugging
+
+![Ghidra](https://img.shields.io/badge/Ghidra-8F0000?style=for-the-badge)
+![IDA](https://img.shields.io/badge/IDA-6D28D9?style=for-the-badge)
+![GDB](https://img.shields.io/badge/GDB-333333?style=for-the-badge)
+![x64dbg](https://img.shields.io/badge/x64dbg-1E293B?style=for-the-badge)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
+
+### Cloud & Creative Stack
+
+![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![OVHcloud](https://img.shields.io/badge/OVHcloud-123F6D?style=for-the-badge&logo=ovh&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Blender](https://img.shields.io/badge/Blender-F5792A?style=for-the-badge&logo=blender&logoColor=white)
+![Adobe](https://img.shields.io/badge/Adobe%20Creative-FF0000?style=for-the-badge&logo=adobe&logoColor=white)
+
+</div>
+
+## 🚀 Engineering Mode
+
+<div align="center">
+
+![Systems](https://img.shields.io/badge/SYSTEMS-LOW%20LEVEL%20%2B%20PERFORMANCE-000000?style=for-the-badge&logo=rust)
+![Automation](https://img.shields.io/badge/AUTOMATION-FAST%20REPEATABLE%20WORKFLOWS-7C3AED?style=for-the-badge&logo=githubactions&logoColor=white)
+![AI](https://img.shields.io/badge/AI-AGENTIC%20ENGINEERING-06B6D4?style=for-the-badge&logo=githubcopilot&logoColor=white)
+![Local AI](https://img.shields.io/badge/LOCAL%20AI-OLLAMA%20%2B%20OPEN%20MODELS-000000?style=for-the-badge&logo=ollama&logoColor=white)
+![Reverse](https://img.shields.io/badge/REVERSE%20ENGINEERING-BINARIES%20%2B%20DEBUGGING-8F0000?style=for-the-badge)
+![Cloud](https://img.shields.io/badge/CLOUD-BUILD%20%2B%20DEPLOY-2563EB?style=for-the-badge&logo=googlecloud&logoColor=white)
+
+</div>
+
+> I use AI as a force multiplier, not a replacement for understanding: architecture, exploration, review, refactoring, testing, and delivery are all part of the workflow.
+
+## 🛠️ What I Build
+
+|  | Focus |
+|---|---|
+| ⚡ | **Fast, reliable software** with strong engineering fundamentals |
+| 🦀 | **Systems and tooling** driven by Rust, C, and low-level problem solving |
+| 🧩 | **Reverse engineering** focused on binary analysis, debugging, and software internals |
+| 🧠 | **Local AI environments** with Ollama, open models, and agent-driven workflows |
+| 🤖 | **AI-agent workflows** that accelerate research, coding, review, and delivery |
+| ☁️ | **Cloud-ready services** designed to be deployed, monitored, and improved |
+| 🎨 | **Technical + creative projects** combining code, media, and visual production |
+
+## 🎯 Operating Principles
+
+<div align="center">
+
+![Think first](https://img.shields.io/badge/THINK-ARCHITECTURE%20BEFORE%20CODE-111827?style=for-the-badge)
+![Ship](https://img.shields.io/badge/SHIP-WORKING%20SOFTWARE-111827?style=for-the-badge)
+![Test](https://img.shields.io/badge/VERIFY-TEST%20WHAT%20MATTERS-111827?style=for-the-badge)
+![Learn](https://img.shields.io/badge/LEARN-ADAPT%20CONTINUOUSLY-111827?style=for-the-badge)
+
+</div>
+
+## 💬 Let's Connect
+
+Got an idea, an ambitious experiment, or a project worth building?<br>
+👉 Check out my [repositories](https://github.com/Naellito?tab=repositories) or reach me through my [YouTube channel](https://www.youtube.com/@naelelafia8628).
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:7C3AED,100:111827&height=120&section=footer" alt="Decorative footer" width="100%" />
+</div>
